@@ -159,11 +159,10 @@ const technologies = [
         <img src="/logo.png" className="App-logo" alt="logo" />
         <div className="hero-content">
           <h1><span className="gradient-text">Boostez votre créativité</span> 🚀</h1>
-          <h2 className="subtitle">Projets de développement <span className="highlight">sur mesure</span></h2>
+          <h2 className="subtitle">Idées de projets innovants <span className="highlight">pour les développeurs</span></h2>
           <p className="description">
             <span className="emoji">✨</span> Transformez vos idées en code ! 
-            Générez des concepts innovants pour enrichir votre 
-            <span className="github-text"> GitHub</span> et impressionner les recruteurs.
+            Générez des concepts originaux pour enrichir votre <span className="github-text">GitHub</span> et impressionner les recruteurs.
           </p>
         </div>
       </section>
