@@ -148,7 +148,7 @@ const technologies = [
   };
 
   const shareOnTwitter = () => {
-    const text = `J'ai généré une idée de projet ${mode} : "${currentIdea}" - Créé avec l'app GitHub Project Generator!`;
+    const text = `J'ai généré une idée de projet ${mode} : "${currentIdea}" - App créée par Dounia Boukrim | @DouniaCodes`;
     const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
     window.open(url, '_blank');
   };
